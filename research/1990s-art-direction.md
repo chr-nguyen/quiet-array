@@ -1,5 +1,7 @@
 # Late-1990s 3D: research and the Last Light art pass
 
+**Current art direction:** see the [2026-10-18 moodboard pass](moodboard-art-pass.md) for the active materials, violet dusk lighting, foliage, and ivory truck. The research below is retained as the foundation and history of the earlier nighttime pass; the intermediate clean-materials edit is recorded in `clean-materials-prompt.md`.
+
 Research and implementation: 2026-10-15. Focus: a readable first-person gas station on Ubuntu, informed by the texture economy of early 3D and the atmosphere of survival horror. Historical observations below are attributed; specific visual and musical choices for Last Light are our design judgments.
 
 ## Small textures did substantial work

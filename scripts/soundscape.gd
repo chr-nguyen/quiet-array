@@ -58,8 +58,10 @@ func _spatial(file: String, at: Vector3, volume: float, distance: float, loop: b
 	return node
 
 func update_listener(at: Vector3, delta: float) -> void:
-	var in_footprint := absf(at.x) < 6.95 and at.z > -10.95
+	var in_footprint := (absf(at.x) < 6.95 and at.z > -11) or (at.x > 1 and at.x < 6.95 and at.z <= -11 and at.z > -15.95)
 	var target := clampf((-at.z - 0.7) / 2.4, 0, 1) if in_footprint else 0.0
+	if preload("res://scripts/hills.gd").is_indoors(at):
+		target = 1.0
 	interior_mix = move_toward(interior_mix, target, delta * 0.8)
 	forest.volume_db = lerpf(-17, -30, interior_mix)
 	outdoor_filter.cutoff_hz = lerpf(6500, 850, interior_mix)

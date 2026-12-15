@@ -75,6 +75,27 @@ func _run() -> void:
 	await frames(65)
 	player.test_direction = Vector2.ZERO
 	check(player.position.x < 6.65, "side wall collision contains player")
+	# Enter and leave the extension through the actual staff opening.
+	player.position = Vector3(5.7, 0.15, -9.6)
+	player.velocity = Vector3.ZERO
+	player.rotation = Vector3.ZERO
+	player.test_direction = Vector2(0, -1)
+	await frames(60)
+	player.test_direction = Vector2.ZERO
+	await frames(100)
+	check(player.position.z < -12.6 and player.is_on_floor(), "staff doorway leads to a supported backroom floor")
+	check(game.soundscape.interior_mix > 0.95, "backroom retains indoor sound treatment")
+	check(player.footstep.stream == player.tile_step, "backroom uses indoor footsteps")
+	player.test_direction = Vector2(0, 1)
+	await frames(60)
+	player.test_direction = Vector2.ZERO
+	check(player.position.z > -10.5, "staff passage allows returning to the shop")
+	player.position = Vector3(2.3, 0.15, -13)
+	player.velocity = Vector3.ZERO
+	player.test_direction = Vector2(-1, 0)
+	await frames(50)
+	player.test_direction = Vector2.ZERO
+	check(player.position.x > 1.4, "backroom wall contains the player")
 	print("SMOKE_RESULT: %d failures" % failures.size())
 	stop_audio(game)
 	# Fixed-FPS tests outrun the real audio thread; allow its stop commands to drain.

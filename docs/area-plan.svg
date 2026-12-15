@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1050" height="650" viewBox="0 0 1050 650">
+<rect width="1050" height="650" fill="#17251f"/>
+<style>text{font-family:system-ui,sans-serif;fill:#ede9d8}.small{font-size:12px;fill:#bac8b9}.label{font-size:15px;font-weight:600}.road{fill:none;stroke:#aba99b;stroke-width:14;stroke-linecap:round;stroke-linejoin:round}.proposal{fill:#18281f;stroke:#e5bc72;stroke-width:2}</style>
+<text x="32" y="32" font-size="23" font-weight="700">LAUREL HOLLOW — AREA PLAN</text>
+<text x="32" y="55" class="small">Implemented roads and destinations · numbered markers locate built roadside landmarks</text>
+<polyline points="201.0,336.5 280.5,243.8 431.6,209.3 505.8,124.5" fill="none" stroke="#304537" stroke-width="1.3"/>
+<polyline points="232.8,336.5 312.3,243.8 463.3,209.3 537.5,124.5" fill="none" stroke="#304537" stroke-width="1.3"/>
+<polyline points="264.6,336.5 344.1,243.8 495.1,209.3 569.4,124.5" fill="none" stroke="#304537" stroke-width="1.3"/>
+<polyline points="296.4,336.5 375.9,243.8 527.0,209.3 601.1,124.5" fill="none" stroke="#304537" stroke-width="1.3"/>
+<polyline points="836.8,50.3 833.5,58.2 830.3,66.2 827.0,74.2 823.8,82.1 820.6,90.0 817.4,98.0 814.2,105.9 811.0,113.9 807.9,121.8 804.8,129.8 801.7,137.8 798.7,145.7 795.7,153.6 792.8,161.6 789.9,169.6 787.1,177.5 784.3,185.4 781.5,193.4 778.8,201.3 776.2,209.3 773.6,217.2 771.1,225.2 768.7,233.2 766.2,241.1 763.9,249.0 761.6,257.0 759.4,264.9 757.2,272.9 755.1,280.9 753.0,288.8 751.0,296.8 749.0,304.7 747.1,312.6 745.2,320.6 743.4,328.6 741.7,336.5 739.9,344.4 738.2,352.4 736.5,360.3 734.9,368.3 733.3,376.2 731.7,384.2 730.2,392.1 728.6,400.1 727.1,408.1 725.6,416.0 724.1,423.9 723.3,431.9 724.2,439.8 725.1,447.8 725.9,455.8 726.8,463.7 727.6,471.6 728.4,479.6 729.2,487.6 730.0,495.5 730.7,503.4 731.4,511.4 732.1,519.3 732.7,527.3 733.3,535.2 733.8,543.2 734.3,551.1 734.7,559.1" fill="none" stroke="#335c66" stroke-width="34" stroke-linecap="round"/>
+<polyline points="836.8,50.3 833.5,58.2 830.3,66.2 827.0,74.2 823.8,82.1 820.6,90.0 817.4,98.0 814.2,105.9 811.0,113.9 807.9,121.8 804.8,129.8 801.7,137.8 798.7,145.7 795.7,153.6 792.8,161.6 789.9,169.6 787.1,177.5 784.3,185.4 781.5,193.4 778.8,201.3 776.2,209.3 773.6,217.2 771.1,225.2 768.7,233.2 766.2,241.1 763.9,249.0 761.6,257.0 759.4,264.9 757.2,272.9 755.1,280.9 753.0,288.8 751.0,296.8 749.0,304.7 747.1,312.6 745.2,320.6 743.4,328.6 741.7,336.5 739.9,344.4 738.2,352.4 736.5,360.3 734.9,368.3 733.3,376.2 731.7,384.2 730.2,392.1 728.6,400.1 727.1,408.1 725.6,416.0 724.1,423.9 723.3,431.9 724.2,439.8 725.1,447.8 725.9,455.8 726.8,463.7 727.6,471.6 728.4,479.6 729.2,487.6 730.0,495.5 730.7,503.4 731.4,511.4 732.1,519.3 732.7,527.3 733.3,535.2 733.8,543.2 734.3,551.1 734.7,559.1" fill="none" stroke="#5e8790" stroke-width="2" stroke-dasharray="6 10"/>
+<polyline points="81.8,495.5 373.2,495.5 487.2,495.5 540.2,476.9 579.9,439.8 606.4,389.5 617.0,344.4 622.4,264.9 622.4,190.8 638.2,153.6 664.8,124.5 731.0,111.2 760.1,111.2" class="road"/>
+<polyline points="860.9,111.2 927.1,111.2" class="road"/>
+<polyline points="622.4,264.9 646.2,264.9 672.7,259.6 685.9,249.0 685.9,235.8" fill="none" stroke="#b49b74" stroke-width="8" stroke-linecap="round"/>
+<rect x="667.9499999999999" y="225.79999999999998" width="36" height="36" rx="5" fill="#b49b74"/>
+<rect x="679.9499999999999" y="216.85" width="12" height="22" fill="#d9d9c7" stroke="#53635a" stroke-width="2"/>
+<text x="708.9" y="219.8" class="label">House 12</text>
+<text x="708.9" y="238.8" class="small">Side entry / garage</text>
+<text x="552.4" y="294.9" class="small">Gravel drive</text>
+<rect x="338.25" y="417.5" width="70" height="60" rx="4" fill="#5c6258"/><rect x="354.25" y="419.5" width="38" height="18" fill="#c2bfa5"/>
+<text x="335.2" y="404.5" class="label">Gas station</text>
+<rect x="69.75" y="475.5" width="24" height="40" rx="8" fill="#6c7164"/>
+<text x="66.8" y="540.5" class="label">Ridge tunnel</text>
+<text x="66.8" y="557.5" class="small">Existing closure</text>
+<rect x="760.5" y="101.25" width="100" height="20" fill="#854c3e" stroke="#c3a374" stroke-width="3"/>
+<text x="762.5" y="86.2" class="label">Covered bridge</text>
+<text x="853.2" y="190.8" class="small">Laurel Creek</text>
+<text x="892.6" y="143.2" class="label">Town →</text>
+<polyline points="696.5,98.0 746.9,98.0" fill="none" stroke="#e5bc72" stroke-width="3" stroke-dasharray="4 4"/>
+<text x="651.5" y="66.2" class="small">Gradual stop / no gate</text>
+<circle cx="585.25" cy="174.85" r="13" class="proposal"/><text x="585.25" y="179.85" text-anchor="middle" font-size="14">1</text>
+<circle cx="725.6999999999999" cy="148.35" r="13" class="proposal"/><text x="725.6999999999999" y="153.35" text-anchor="middle" font-size="14">2</text>
+<circle cx="542.8499999999999" cy="392.15" r="13" class="proposal"/><text x="542.8499999999999" y="397.15" text-anchor="middle" font-size="14">3</text>
+<circle cx="712.4499999999999" cy="182.79999999999998" r="13" class="proposal"/><text x="712.4499999999999" y="187.79999999999998" text-anchor="middle" font-size="14">4</text>
+<text x="35" y="580" class="label">Roadside landmarks</text>
+<text x="35" y="606" class="small">1  Overlook / turnout     2  Creek access     3  Forestry spur     4  Pump shed</text>
+<text x="35" y="632" class="small">Schematic — curves and symbols simplified. Keep long quiet stretches between landmarks.</text>
+<text x="980" y="60" font-size="20">N ↑</text>
+</svg>

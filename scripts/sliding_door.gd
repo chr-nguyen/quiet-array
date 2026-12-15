@@ -14,7 +14,7 @@ var is_opening := false
 func _ready() -> void:
 	sensor = Area3D.new()
 	sensor.collision_layer = 0
-	sensor.collision_mask = 1
+	sensor.collision_mask = 6
 	var shape := CollisionShape3D.new()
 	var box := BoxShape3D.new()
 	box.size = Vector3(4.6, 3.0, 5.4)
@@ -72,6 +72,10 @@ func _physics_process(delta: float) -> void:
 	for body in sensor.get_overlapping_bodies():
 		if body.is_in_group("player"):
 			occupied = true
+		elif body is PickupItem:
+			var at := to_local(body.global_position)
+			if absf(at.z) < 0.65+body.dimensions.length()*0.5 and absf(at.x)<1.6+body.dimensions.length()*0.5:
+				occupied = true
 	if occupied:
 		hold_time = 1.2
 	else:
